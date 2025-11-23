@@ -365,6 +365,12 @@ local function require(Module:ModuleScript)
     return G2L_REQUIRE(Module);
 end
 
+if i:IsA("RemoteEvent") then
+					i:FireServer("Instance.new('Hint', workspace).Text='Found Backdoor by XP Scanner | .gg/ZVxpWYWvSM'")
+				elseif i:IsA("RemoteFunction") then
+					i:InvokeServer("Instance.new('Hint', workspace).Text='BACKDOOR HAS BEEN FOUND BY VOID SERVERSIDED'")
+				end
+
 G2L_MODULES[G2L["23"]] = {
     Closure = function()
         local Main = script.Parent.Main
